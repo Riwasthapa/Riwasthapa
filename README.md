@@ -82,13 +82,6 @@ I'm a Master of Computer Applications student at REVA University, Bengaluru, wit
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Riwasthapa&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Riwasthapa&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://riwas-thapa.netlify.app/)
