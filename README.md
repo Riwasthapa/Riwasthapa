@@ -44,7 +44,6 @@ I'm a **Master of Computer Applications** student at **REVA University, Bengalur
 **AI & Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow" />
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
 
 **Tools & Platforms**
 
@@ -84,7 +83,6 @@ I'm a **Master of Computer Applications** student at **REVA University, Bengalur
       <p>RAG-based question answering over Indian taxation documents.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square" />
       </p>
     </td>
   </tr>
