@@ -33,21 +33,31 @@ I'm a **Master of Computer Applications** student at **REVA University, Bengalur
 
 <img src="https://skillicons.dev/icons?i=java,python,postgres&theme=dark" alt="Languages" />
 
+<br />
+
 **Backend & Frameworks**
 
 <img src="https://skillicons.dev/icons?i=spring,django,fastapi&theme=dark" alt="Backend and frameworks" />
+
+<br />
 
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="Databases" />
 
+<br />
+
 **AI & Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow" />
 
+<br />
+
 **Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Tools" />
+
+<br />
 
 </div>
 
