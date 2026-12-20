@@ -45,7 +45,7 @@ I'm a **Master of Computer Applications** student at **REVA University, Bengalur
 
 <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow" />
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white&v=2)
 
 **Tools & Platforms**
 
@@ -85,7 +85,7 @@ I'm a **Master of Computer Applications** student at **REVA University, Bengalur
       <p>RAG-based question answering over Indian taxation documents.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google-gemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google-gemini&logoColor=white&v=2" />
         <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square" />
       </p>
     </td>
